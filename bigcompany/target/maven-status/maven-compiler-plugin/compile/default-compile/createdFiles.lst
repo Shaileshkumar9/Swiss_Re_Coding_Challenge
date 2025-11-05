@@ -1,0 +1,4 @@
+com\bigcompany\repository\EmployeeRepository.class
+com\bigcompany\model\Employee.class
+com\bigcompany\service\AnalyzerService.class
+com\bigcompany\Main.class
